@@ -1,0 +1,19 @@
+{
+  "num": 53,
+  "title": "Real vs Fake AI Image Detector",
+  "concept": "Deepfake awareness",
+  "summary": "Teaching demo that scores image clues for real vs AI-made style artifacts.",
+  "kind": "vision_class",
+  "labels": [
+    "real",
+    "fake"
+  ],
+  "demo_map": {
+    "real": "Likely REAL photo",
+    "fake": "Likely AI-FAKE style"
+  },
+  "range": [
+    1,
+    9
+  ]
+}
